@@ -1,16 +1,31 @@
-# MediNest Pharmacy Store 
+# MediNest Pharmacy Store
 
 A modern, bold pharmacy storefront and admin console built with React 18, Vite and React Router. Frontend-only demo: all data lives in the browser's localStorage.
 
-## Run
+## Live demo
+https://medinest-pharmacystore.vercel.app
+
+## Tech stack
+- **Frontend:** React 18 (hooks and Context API)
+- **Build tool:** Vite 5
+- **Routing:** React Router 6
+- **Styling:** custom CSS design system (no UI framework), Bootstrap Icons, Google Fonts (Fraunces, Instrument Sans)
+- **Storage:** browser localStorage (no backend)
+- **Security (demo level):** Web Crypto API, PBKDF2 salted password hashing
+- **Testing:** Node.js built-in test runner (`node:test`)
+- **Hosting:** Vercel, with automatic deploys from GitHub
+
+## Run locally
 ```bash
-cd into the project folder.
+git clone https://github.com/tejaswinigudiseva08/MediNest-PharmacyStore.git
+cd MediNest-PharmacyStore
 npm install
 npm run dev      # http://localhost:5173
 ```
 
 ## Demo logins
 One sign-in page for everyone; the email decides the role.
+
 - **Admin:** `admin@medinest.com` or any `@admin.com` address, password `admin123`. You are taken to the admin dashboard.
 - **Customer:** any other email (register first). You are taken to the store. Passwords are salted and hashed (PBKDF2). Accounts created by v1 (plain text) are upgraded automatically on first login.
 
