@@ -1,4 +1,4 @@
-# MediNest Pharmacy Store (v2)
+# MediNest Pharmacy Store 
 
 A modern, bold pharmacy storefront and admin console built with React 18, Vite and React Router. Frontend-only demo: all data lives in the browser's localStorage.
 
